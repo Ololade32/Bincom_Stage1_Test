@@ -1,4 +1,4 @@
-# Bincom ICT Solutions - Python Preliminary Test (Stage 1)
+# Bincom Dev Center - Python Preliminary Test (Stage 1)
 
 This repository contains my solution for the Stage 1 Preliminary Online Interview Test for the Python Developer role at Bincom ICT Solutions.
 
