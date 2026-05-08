@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>LGA Results</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body class="container mt-5">
+    <h2>Question 2: Summed Results by LGA</h2>
+    <form method="POST" class="mt-4">
+        <select name="lga_id" class="form-select w-50">
+            {% for lga in lgas %}
+            <option value="{{ lga.lga_id }}">{{ lga.lga_name }}</option>
+            {% endfor %}
+        </select>
+        <button type="submit" class="btn btn-success mt-3">View Summed Results</button>
+    </form>
+
+    {% if selected_results %}
+    <table class="table table-bordered mt-4">
+        <thead><tr><th>Party</th><th>Total Score</th></tr></thead>
+        <tbody>
+            {% for row in selected_results %}
+            <tr><td>{{ row.party_abbreviation }}</td><td>{{ row.total_score }}</td></tr>
+            {% endfor %}
+        </tbody>
+    </table>
+    {% endif %}
+    <br><a href="/">Back to Home</a>
+</body>
+</html>

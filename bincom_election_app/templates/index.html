@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Polling Unit Results</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body class="container mt-5">
+    <h1>Question 1: Individual Polling Unit Results</h1>
+    <p class="text-muted">Displaying results for Polling Unit #8</p>
+    
+    <table class="table table-striped mt-3">
+        <thead class="table-dark">
+            <tr>
+                <th>Party</th>
+                <th>Score</th>
+            </tr>
+        </thead>
+        <tbody>
+            {% for row in results %}
+            <tr>
+                <td>{{ row.party_abbreviation }}</td>
+                <td>{{ row.party_score }}</td>
+            </tr>
+            {% endfor %}
+        </tbody>
+    </table>
+    <div class="mt-4">
+        <a href="/lga" class="btn btn-primary">Go to Question 2 (LGA Totals)</a>
+        <a href="/add-result" class="btn btn-outline-success">Go to Question 3 (Add Result)</a>
+    </div>
+</body>
+</html>
