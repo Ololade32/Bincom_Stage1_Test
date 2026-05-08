@@ -1,0 +1,20 @@
+# Bincom Election Results Web App
+
+A Flask-based web application that displays and manages election results from a MySQL database.
+
+## Features
+- **Question 1:** View individual polling unit results.
+- **Question 2:** Select an LGA to see the total summed results for all parties in that area.
+- **Question 3:** Add and store new polling unit results into the database.
+
+## Technologies Used
+- **Backend:** Python (Flask)
+- **Database:** MySQL
+- **Frontend:** HTML5, Bootstrap 5
+
+## Setup Instructions
+1. **Database:** Import the provided `bincom_test.sql` file into your MySQL server.
+2. **Configuration:** Update the database credentials in `app.py`.
+3. **Installation:**
+   ```bash
+   pip install flask mysql-connector-python
